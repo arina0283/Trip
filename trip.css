@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -961,4 +960,102 @@ button, input, select {
 .language-switcher button.active {
     background: #c5a45a;
     color: #14251d;
+}
+
+
+/* =================================
+   QAZAQTRIP — KAZAKH CULTURE
+================================= */
+
+.culture-section {
+    background: #F8F7F2;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.culture-card {
+    background: #FFFFFF;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 35px #00000012;
+}
+
+.culture-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.culture-card-content {
+    padding: 23px 20px 26px;
+}
+
+.culture-card-content span {
+    color: #B58B55;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.culture-card-content h3 {
+    font: 500 23px 'Playfair Display', serif;
+    color: #1D2B23;
+    margin: 14px 0 12px;
+}
+
+.culture-card-content p {
+    color: #85857E;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.culture-note {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #1D2B23;
+    color: white;
+    padding: 25px 30px;
+    margin-top: 30px;
+}
+
+.culture-note span {
+    color: #D6B78F;
+    font-size: 27px;
+}
+
+.culture-note p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 1000px) {
+    .culture-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .culture-card img {
+        height: 230px;
+    }
+
+    .culture-note {
+        padding: 20px;
+        align-items: flex-start;
+    }
 }
